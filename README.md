@@ -51,6 +51,7 @@ Version 1.0 — 2026-05-09
 - [ ] Client/JSON implementation in JavaScript
 - [ ] Client/JSON implementation in PHP 8
 - [ ] Client/JSON implementation in Python 3
+- [ ] Client/JSON implementation in Rust
 - [ ] Benchmarks to start monitoring performance
 
 ## SPECIFICATIONS
