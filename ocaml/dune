@@ -32,9 +32,9 @@
 (env
  (default
   (ocamlopt_flags
-   (:standard -O2)))
+   (:standard -O3)))
  (coverage
   (flags
    (:standard -w -71))
   (ocamlopt_flags
-   (:standard -O2))))
+   (:standard -O3))))
