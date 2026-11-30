@@ -21,3 +21,20 @@ From most to least important:
 2. Readability
 3. Performance
 4. Feature completeness
+
+## Automated Assistance
+
+We welcome coding assistants as brainstorm and code review partners, but not for "vibe coding".  Always:
+
+1. Clarify requirements: prompt the LLM to ask questions to avoid assumptions
+2. Brainstorm potential solutions back and forth
+3. Select the best solution
+4. Master every single line you commit under your name!
+
+## Git
+
+All commits must reference GitHub issue number(s).
+
+### Commit Messages
+
+Summarize the work done and always refer to GitHub issue(s) involved, in 50 to 72 characters, like "OCaml: fix float16 decoding (#1234 #2345)"  See history for examples.  Exceptionally, a blank line and further details in Markdown may follow, wrapped to 72 characters.
