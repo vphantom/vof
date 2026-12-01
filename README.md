@@ -46,12 +46,6 @@ Version 1.0 — 2026-05-09
 
 ## ROADMAP
 
-- [x] Full reference implementation in OCaml
-- [x] Client/JSON implementation in Perl 5
-- [ ] Client/JSON implementation in JavaScript
-- [ ] Client/JSON implementation in PHP 8
-- [ ] Client/JSON implementation in Python 3
-- [ ] Client/JSON implementation in Rust
 - [ ] Benchmarks to start monitoring performance
 
 ## SPECIFICATIONS
@@ -68,12 +62,7 @@ Version 1.0 — 2026-05-09
 * [JavaScript](javascript/TODO.md) (planned)
 * [PHP 8](php/TODO.md) (planned)
 * [Python 3](python3/TODO.md) (planned)
-* Java 17 (being considered)
-* Go 1.18 (being considered)
-* Swift (being considered)
-* F# (if there is demand)
-* Ruby (if there is demand)
-* Rust (if there is demand)
+( [Rust](rust/TODO.md) (planned)
 
 ## ACKNOWLEDGEMENTS
 
